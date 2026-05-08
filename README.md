@@ -27,12 +27,6 @@ Install the package and associate "godoc" as a new link type:
 make test
 ```
 
-## Byte-compiling
-
-```sh
-make compile
-```
-
 ## Cleaning build artefacts
 
 ```sh
