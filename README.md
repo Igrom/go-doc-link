@@ -10,6 +10,9 @@ documentation, extracts all HTTP/HTTPS links from the Markdown response,
 prompts you to choose one of them, and stores it via `org-store-link-plist` so
 that `org-insert-link` (`C-c C-l`) can insert it afterwards.
 
+It is recommended to use `org-link-set-parameters` to associate the function with an new link function.
+This way, you can press `org-store-link` (`C-c l`) while the point is on a Go symbol, and `org-link--try-link-store-functions` will do the rest.
+
 ## Installation
 
 Install the package and associate "godoc" as a new link type:
