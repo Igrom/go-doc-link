@@ -7,8 +7,8 @@ Store Org links from Go LSP hover documentation directly into `org-stored-links`
 With point on a Go symbol in a buffer managed by `lsp-mode`, call
 `M-x go-doc-link-store`. The command queries the LSP server for hover
 documentation, extracts all HTTP/HTTPS links from the Markdown response,
-prompts you to choose one, and registers it via `org-store-link-plist` so
-that `org-insert-link` (`C-c C-l`) can insert it immediately.
+prompts you to choose one of them, and stores it via `org-store-link-plist` so
+that `org-insert-link` (`C-c C-l`) can insert it afterwards.
 
 ## Installation
 
