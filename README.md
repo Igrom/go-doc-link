@@ -13,7 +13,7 @@ that `org-insert-link` (`C-c C-l`) can insert it immediately.
 ## Installation
 
 Install the package and associate "godoc" as a new link type:
-
+    
 ```elisp
 (use-package go-doc-link
   :ensure t
